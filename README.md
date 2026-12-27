@@ -42,3 +42,7 @@ Arquivos gerados em `outputs/`:
 
 - `probability_examples.csv` — tabela de exemplos numéricos;
 - `normal_area_95_135.png`, `normal_area_acima_148.png`, `normal_area_ate_140.png` — áreas sob a normal.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
